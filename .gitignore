@@ -1,15 +1,3 @@
 node_modules/
-
 .DS_Store
-Thumbs.db
 
-dist/
-build/
-
-*.log
-
-*.tmp
-*.swp
-
-
-.env
