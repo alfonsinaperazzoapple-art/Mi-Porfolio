@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alfon — Portfolio</title>
+
+  <!-- Fuentes -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&family=Montserrat:wght@400;600;700&family=Poppins:wght@500;600&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <h1 class="logo">Alfonsina Juliana Perazzo</h1>
+      <nav class="nav">
+        <a href="#proyectos">Proyectos</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <button class="menu-btn">&#9776;</button>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-inner container">
+      <h2 class="hero-title">
+        Soy <span>Alfon</span>
+        <img src="assets/alfo.jpg" alt="Foto de Alfon" class="perfil">
+      </h2>
+      <p>Desarrollador web junior apasionado por crear aplicaciones limpias, funcionales y estéticamente prolijas.</p>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about container">
+    <h3>Sobre mí</h3>
+    <p>Creo soluciones web que combinan funcionalidad y diseño limpio. Busco crecer como desarrollador y aportar valor en cada proyecto.</p>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="proyectos" class="projects container">
+    <h2>Mis Proyectos</h2>
+    <div class="grid">
+
+      <!-- Agenda Local -->
+      <div class="project-card">
+        <img src="assets/agenda-local.png" alt="Agenda Local" class="project-img">
+        <h3 class="project-title">Agenda Local</h3>
+        <p class="project-description">Aplicación para organizar tareas y eventos locales con interfaz clara y funcional.</p>
+        <div style="margin:16px 0; display:flex; gap:10px;">
+          <a href="agenda-local/index.html" class="small-btn" target="_blank">Ver Proyecto</a>
+          <a href="https://github.com/tuusuario/agenda-local" class="small-btn" target="_blank">Código en GitHub</a>
+        </div>
+      </div>
+
+      <!-- Agenda Backend -->
+      <div class="project-card">
+        <img src="assets/agenda-backend.png" alt="Agenda Backend" class="project-img">
+        <h3 class="project-title">Agenda Backend</h3>
+        <p class="project-description">Backend para organizar tareas y contactos con persistencia en base de datos.</p>
+        <div style="margin:16px 0; display:flex; gap:10px;">
+          <a href="agenda-backend/index.html" class="small-btn" target="_blank">Ver Proyecto</a>
+          <a href="https://github.com/tuusuario/agenda-backend" class="small-btn" target="_blank">Código en GitHub</a>
+        </div>
+      </div>
+
+      <!-- App del Clima -->
+      <div class="project-card">
+        <img src="assets/app-clima.png" alt="App del Clima" class="project-img">
+        <h3 class="project-title">App del Clima</h3>
+        <p class="project-description">Muestra el clima actual y pronóstico de cualquier ciudad del mundo usando APIs externas.</p>
+        <div style="margin:16px 0; display:flex; gap:10px;">
+          <a href="app-clima/index.html" class="small-btn" target="_blank">Ver Proyecto</a>
+          <a href="https://github.com/tuusuario/app-clima" class="small-btn" target="_blank">Código en GitHub</a>
+        </div>
+      </div>
+
+      <!-- Página Personal -->
+      <div class="project-card">
+        <img src="assets/pagina-personal.png" alt="Página Personal" class="project-img">
+        <h3 class="project-title">Página Personal</h3>
+        <p class="project-description">Mi página personal con mis proyectos, habilidades y contacto profesional.</p>
+        <div style="margin:16px 0; display:flex; gap:10px;">
+          <a href="pagina-personal/index.html" class="small-btn" target="_blank">Ver Proyecto</a>
+          <a href="https://github.com/tuusuario/pagina-personal" class="small-btn" target="_blank">Código en GitHub</a>
+        </div>
+      </div>
+
+      <!-- Challenge -->
+      <div class="project-card">
+        <img src="assets/challenge.png" alt="Challenge JS" class="project-img">
+        <h3 class="project-title">Challenge 70 Ejercicios</h3>
+        <p class="project-description">70 ejercicios de JavaScript para practicar lógica, algoritmos y manipulación del DOM.</p>
+        <div style="margin:16px 0; display:flex; gap:10px;">
+          <a href="challenge/index.html" class="small-btn" target="_blank">Ver Proyecto</a>
+          <a href="https://github.com/tuusuario/desafio" class="small-btn" target="_blank">Código en GitHub</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="contact">
+    <h2>Contacto</h2>
+    <form>
+      <label>Nombre
+        <input type="text" name="nombre" required>
+      </label>
+      <label>Email
+        <input type="email" name="email" required>
+      </label>
+      <label>Mensaje
+        <textarea name="mensaje" rows="4" required></textarea>
+      </label>
+      <button type="submit" class="btn">Enviar</button>
+    </form>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <p>©️ 2025 Alfon — Portfolio</p>
+    <div class="social-links">
+      <a href="https://github.com/tuusuario" target="_blank"><i class="fab fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/tuusuario/" target="_blank"><i class="fab fa-linkedin"></i></a>
+    </div>
+  </footer>
+
+</body>
+</html>
+
+
+
